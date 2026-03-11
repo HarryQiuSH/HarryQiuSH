@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Harry 👋
 
-<!--
-**HarryQiuSH/HarryQiuSH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist | ML Engineer | Applied AI
 
-Here are some ideas to get you started:
+My work sits at the intersection of:
+- machine learning
+- experimentation and causal inference
+- data platform engineering
+- decision analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning messy real-world data into models, experiments, and tools that support better decisions.
+
+## Skills
+- Python
+- SQL
+- Snowflake
+- PyTorch
+- AWS
+- Streamlit
+
+## Contact
+- [LinkedIn](https://www.linkedin.com/in/harryshqiu/)
